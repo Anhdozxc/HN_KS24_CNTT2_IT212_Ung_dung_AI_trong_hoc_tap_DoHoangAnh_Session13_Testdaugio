@@ -1,0 +1,46 @@
+HISTORY PROMPTS - FASTTRACK DELIVERY
+
+Prompt 01
+Đóng vai IT Consultant và System Analyst. Tôi chọn chủ đề Hệ thống Quản lý Giao nhận & Logistics. Hãy đề xuất phạm vi bản đầu hợp lý trong 30 phút, tránh đưa chức năng quá lớn như tối ưu GPS thời gian thực.
+
+Prompt 02
+Giữ tên hệ thống là FastTrack Delivery. Từ phạm vi đã chọn, hãy xác định ít nhất 4 phân hệ cốt lõi và mô tả ngắn nhiệm vụ của từng phân hệ.
+
+Prompt 03
+Hãy xác định các actor của FastTrack Delivery. Bắt buộc có ít nhất Khách hàng, Điều phối viên, Shipper và Quản trị viên; nêu đúng quyền chính của từng actor.
+
+Prompt 04
+Dựa trên actor và phân hệ ở trên, hãy viết 6 User Stories theo mẫu: “Là [actor], tôi muốn [mục tiêu] để [lợi ích]”. Mỗi User Story phải gắn với một nhu cầu giao nhận thực tế.
+
+Prompt 05
+Hãy lập danh sách yêu cầu chức năng cho FastTrack Delivery. Mỗi yêu cầu có mã FR-xx, ngắn gọn, kiểm thử được và bao quát tạo đơn, tracking, điều phối, vận hành giao hàng, COD và báo cáo.
+
+Prompt 06
+Rà soát danh sách yêu cầu chức năng vừa tạo. Hãy bổ sung các điều kiện còn thiếu về: sinh mã vận đơn duy nhất, phân quyền shipper, bằng chứng giao thành công và điều kiện hủy đơn.
+
+Prompt 07
+Hãy thiết kế quy tắc nghiệp vụ về trạng thái đơn hàng. Dùng các trạng thái CREATED, ASSIGNED, PICKED_UP, IN_TRANSIT, DELIVERED, DELIVERY_FAILED, CANCELLED; nêu rõ điều kiện chuyển trạng thái và ràng buộc COD.
+
+Prompt 08
+Hãy đề xuất 4 yêu cầu phi chức năng ngắn gọn, đo được hoặc kiểm tra được, thuộc các nhóm: bảo mật RBAC, hiệu năng, toàn vẹn dữ liệu và khả dụng.
+
+Prompt 09
+Hãy tạo sơ đồ Use Case dạng Mermaid cho FastTrack Delivery. Sơ đồ phải có đủ 4 actor và các hành động chính của từng actor; không được gán chức năng quản trị cho Shipper.
+
+Prompt 10
+Kiểm tra lại sơ đồ Use Case vừa tạo: bảo đảm có chức năng “Xử lý ngoại lệ giao hàng” cho Điều phối viên, “Ghi nhận COD” cho Shipper và “Quản lý tài khoản / khu vực” cho Quản trị viên. Hãy sửa sơ đồ nếu thiếu.
+
+Prompt 11
+Hãy tạo sơ đồ ERD Mermaid cho FastTrack Delivery với các bảng USERS, SERVICE_ZONES, DELIVERY_ORDERS, PARCELS, TRACKING_EVENTS, DELIVERY_ASSIGNMENTS và COD_TRANSACTIONS. Chỉ ra PK, FK và quan hệ 1-N hoặc 1-0..1.
+
+Prompt 12
+Rà soát ERD: DELIVERY_ORDERS phải có customer_id, pickup_zone_id và delivery_zone_id; TRACKING_EVENTS phải có actor_id; DELIVERY_ASSIGNMENTS phải có shipper_id và dispatcher_id; COD_TRANSACTIONS phải có ràng buộc một đơn tối đa một giao dịch COD. Hãy chỉnh ERD theo các điều kiện này.
+
+Prompt 13
+Hãy đề xuất kiến trúc mức cao gồm Web/Mobile, API Gateway có xác thực RBAC, bốn module nghiệp vụ, cơ sở dữ liệu quan hệ và dịch vụ thông báo Email/SMS/Push. Trình bày theo luồng dữ liệu dễ hiểu.
+
+Prompt 14
+Hãy tổng hợp thành tài liệu SRS ngắn gọn cho FastTrack Delivery theo cấu trúc: Mục tiêu và phạm vi; Actors và phân hệ; User Stories; Yêu cầu chức năng; Quy tắc nghiệp vụ; Yêu cầu phi chức năng; Kiến trúc; Use Case; ERD.
+
+Prompt 15
+Rà soát bản SRS cuối: loại bỏ câu chào hoặc lời kết rác; không để nguyên mã Mermaid trong tài liệu nộp; chỉ giữ sơ đồ đã render thành hình ảnh; kiểm tra tính nhất quán giữa User Stories, FR, trạng thái đơn và ERD.
